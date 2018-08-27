@@ -2,7 +2,7 @@ As a mission designer/scripter you have the ability to create global markers in 
 These created markers aren't editable by default for any player ingame.
 
 ### Keybinds
-To make our live easier, we hardcoded the keybinds in 3DEN. The keybinds are the default CBA keybinds listed [here](../wiki/For-users#cba-keybinding).
+To make our lives easier, we hardcoded the keybinds in 3DEN. The keybinds are the default CBA keybinds listed [here](../wiki/For-users#cba-keybinding).
 
 ### Functions
 We provide a number of public functions for using our markers.  
