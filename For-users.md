@@ -17,4 +17,4 @@ Default keybinds:
 ### Disclaimer
 Our mod only provides the ability to create military symbols.  
 We do **not** verify the correctness of given combination of icon and modifiers.
-For correct military symbols please refer to the MIL-STD-2525D regulation.
+For correct military symbols please refer to the *MIL-STD-2525D* regulation.
