@@ -1,6 +1,6 @@
-# Code guidelines
+# Coding guidelines
 
-As you know, we have all our own code style, but when we are working on a bigger project together, we must have some code guidelines to hold on to. To make our lives easier. Therefore we are using the [ACE3 code guidelines](https://ace3mod.com/wiki/development/coding-guidelines.html) as a standard. 
+As you know, we all have our own coding styles but when we are working on a bigger project together, we must have some coding guidelines to hold on to. To make our lives easier. Therefore we are using the [ACE3 coding guidelines](https://ace3mod.com/wiki/development/coding-guidelines.html) as our standard. 
 
 # Installation
 
