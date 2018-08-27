@@ -10,7 +10,7 @@ For more information about the function itself and its parameters, you can read 
 
 | Function                                                                                                                                            | Description                                               |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
-| [mts_markers_fnc_createMarker](../mts_marker/blob/release/addons/markers/functions/fnc_createMarker.sqf)                 | Create marker with given channel locality.                |
+| [mts_markers_fnc_createMarker](../blob/release/addons/markers/functions/fnc_createMarker.sqf)                 | Create marker with given channel locality.                |
 | [mts_markers_fnc_createMarkerLocal](https://github.com/Metis-Team/mts_marker/blob/release/addons/markers/functions/fnc_createMarkerLocal.sqf)       | Create marker only on the clients machine.                |
 | [mts_marker_fnc_deleteMarker](https://github.com/Metis-Team/mts_marker/blob/release/addons/markers/functions/fnc_deleteMarker.sqf)                  | Delete marker.                                            |
 | [mts_markers_fnc_generateUniquePrefix](https://github.com/Metis-Team/mts_marker/blob/release/addons/markers/functions/fnc_generateUniquePrefix.sqf) | Generates unique marker prefix name.                      |
