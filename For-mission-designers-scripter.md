@@ -18,7 +18,7 @@ For more information about the function itself and its parameters, you can read 
 | [mts_markers_fnc_setMarkerPosLocal](https://github.com/Metis-Team/mts_marker/blob/release/addons/markers/functions/fnc_setMarkerPosLocal.sqf)       | Sets the new marker position only on the clients machine. |
 
 ### Icon, Modifier and Echolon lists
-For functions like createMarker, IDs are needed for the modifier or echelon parameter. Those IDs can be retrieved from the following lists:
+For functions like createMarker, IDs are needed for the modifier or echelon parameter. Those IDs can be retrieved from the following lists: 
 
 | ID | Icons                          |
 |----|--------------------------------|
@@ -55,7 +55,7 @@ For functions like createMarker, IDs are needed for the modifier or echelon para
 | 30 | Medical                        |
 | 31 | Supply                         |
 | 32 | Transportation                 |
-
+***
 | ID | Modifier 1               |
 |----|--------------------------|
 | 0  | Empty (No marker)        |
@@ -65,7 +65,7 @@ For functions like createMarker, IDs are needed for the modifier or echelon para
 | 4  | Multiple Rocket Launcher |
 | 5  | Single Rocket Launcher   |
 | 6  | Sniper                   |
-
+***
 | ID | Modifier 2        |
 |----|-------------------|
 | 0  | Empty (No marker) |
@@ -76,7 +76,7 @@ For functions like createMarker, IDs are needed for the modifier or echelon para
 | 5  | Mountain          |
 | 6  | VSTOL             |
 | 7  | Wheeled           |
-
+***
 | ID | Group size/Echelon|
 |----|-------------------|
 | 0  | Empty (No marker) |
