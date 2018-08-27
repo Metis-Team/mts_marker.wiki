@@ -1,4 +1,4 @@
-Our PR Manager wouldn't write the wiki page for us, so we need to do it our selfs.
+Our PR Manager wouldn't write the wiki page for us, so we need to do it ourselves.
 
 ### Requirements
 You need the latest version of [CBA_A3](https://github.com/CBATeam/CBA_A3/releases).  
