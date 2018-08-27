@@ -3,5 +3,5 @@ Create NATO joint military symbols after the *MIL-STD-2525D* (or APP-6D, they ar
 
 ### Contents:
 - [For users](../wiki/For-users)
-- [For mission designers/scripters](../wiki/For-mission-designers-scripters)
+- [For mission designers/scripters](../wiki/For-mission-designers)
 - [For developers](../wiki/For-developers)
