@@ -18,3 +18,13 @@ Default keybinds:
 Our mod only provides the ability to create military symbols.  
 We do **not** verify the correctness of given combination of icon and modifiers.
 For correct military symbols please refer to the *APP-6(C)* regulation.
+
+Following modifier restriction apply to:
+
+| Modifier                 | Remarks                                                                        |
+|--------------------------|--------------------------------------------------------------------------------|
+| Attack                   | Normally used with aviation.                                                   |
+| Single Rocket Launcher   | Must be used in conjunction with the field artillery icon.                     |
+| Multiple Rocket Launcher | Must be used in conjunction with the field artillery icon.                     |
+| VSTOL                    | Normally used in conjunction with fixed wing aviation or rotary wing aviation. |
+
