@@ -12,7 +12,7 @@ For more information about the function itself and its parameters, you can read 
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
 | [mts_markers_fnc_createMarker](../blob/release/addons/markers/functions/fnc_createMarker.sqf)                 | Create marker with given channel locality.                |
 | [mts_markers_fnc_createMarkerLocal](../blob/release/addons/markers/functions/fnc_createMarkerLocal.sqf)       | Create marker only on the clients machine.                |
-| [mts_marker_fnc_deleteMarker](../blob/release/addons/markers/functions/fnc_deleteMarker.sqf)                  | Delete marker.                                            |
+| [mts_markers_fnc_deleteMarker](../blob/release/addons/markers/functions/fnc_deleteMarker.sqf)                  | Delete marker.                                            |
 | [mts_markers_fnc_generateUniquePrefix](../blob/release/addons/markers/functions/fnc_generateUniquePrefix.sqf) | Generates unique marker prefix name.                      |
 | [mts_markers_fnc_setMarkerPos](../blob/release/addons/markers/functions/fnc_setMarkerPos.sqf)                 | Broadcast new marker pos to channel of the origin.        |
 | [mts_markers_fnc_setMarkerPosLocal](../blob/release/addons/markers/functions/fnc_setMarkerPosLocal.sqf)       | Sets the new marker position only on the clients machine. |
