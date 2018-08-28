@@ -32,10 +32,10 @@ For functions like createMarker, IDs are needed for the modifier or echelon para
 | 7  | Anti Armor Motorized           |
 | 8  | Maintenance                    |
 | 9  | Air Defence                    |
-| 10 | Air Defense Missile            |
+| 10 | Air Defence Missile            |
 | 11 | Fixed Wing                     |
 | 12 | Rotary Wing                    |
-| 13 | Unmanned systems               |
+| 13 | Unmanned Systems               |
 | 14 | Engineer                       |
 | 15 | Armored Engineer               |
 | 16 | Motorized Engineer             |
@@ -47,10 +47,10 @@ For functions like createMarker, IDs are needed for the modifier or echelon para
 | 22 | Reconnaissance Armored         |
 | 23 | Reconnaissance Motorized       |
 | 24 | Surface-Surface Missile        |
-| 25 | CBRN                           |
+| 25 | CBRN Defence                   |
 | 26 | Military Intelligence          |
 | 27 | Military Police                |
-| 28 | Signal Unit                    |
+| 28 | Signal                         |
 | 29 | Combat Service Support         |
 | 30 | Medical                        |
 | 31 | Supply                         |
@@ -59,7 +59,7 @@ For functions like createMarker, IDs are needed for the modifier or echelon para
 | ID | Modifier 1               |
 |----|--------------------------|
 | 0  | Empty (No marker)        |
-| 1  | Air assault              |
+| 1  | Air Assault              |
 | 2  | Attack                   |
 | 3  | Maintenance              |
 | 4  | Multiple Rocket Launcher |
