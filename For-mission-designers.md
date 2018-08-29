@@ -12,7 +12,7 @@ For more information about the function itself and its parameters, you can read 
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
 | [mts_markers_fnc_createMarker](../blob/release/addons/markers/functions/fnc_createMarker.sqf)                 | Create marker with given channel locality.                |
 | [mts_markers_fnc_deleteMarker](../blob/release/addons/markers/functions/fnc_deleteMarker.sqf)                  | Delete marker.                                            |
-| [mts_markers_fnc_setMarkerPos](../blob/release/addons/markers/functions/fnc_setMarkerPos.sqf)                 | Broadcast new marker pos to channel of the origin.        |
+| [mts_markers_fnc_setMarkerPos](../blob/release/addons/markers/functions/fnc_setMarkerPos.sqf)                 | Move marker & broadcast based on channel of the origin.        |
 
 ### Icon, Modifier and Echolon lists
 For functions like createMarker, IDs are needed for the modifier or echelon parameter. Those IDs can be retrieved from the following lists: 
