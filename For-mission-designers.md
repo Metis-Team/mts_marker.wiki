@@ -6,7 +6,7 @@ To make our lives easier, we hardcoded the keybinds in 3DEN. The keybinds are th
 
 ### Functions
 We provide a number of public functions for using our markers.  
-For more information about the function itself and its parameters, you can read more about it in the header of every function.
+For more information about the function itself and its parameters, you can read more about them in the header of every function.
 
 | Function                                                                                                    | Description                                                                                           |
 |-------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
