@@ -1,2 +1,2 @@
 ## Content
-- [Keybinds](#keybinds)
+- [Keybinds](/For-mission-designers#keybinds)
