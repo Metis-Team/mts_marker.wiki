@@ -30,7 +30,7 @@ Non-editable, 3DEN or local (ID: -1) markers are always opaque and will therefor
 | Direct (ID: 5)              | Broadcast to every player which is max. 40 meters in the vicinity of the initiator. |
 | Local (ID: -1; script only) | Broadcast only to the initiator.                                                    |
 
-### Icon, Modifier and Echolon lists
+### Icon, Modifier and Echolon IDs
 For functions like createMarker, IDs are needed for the modifier or echelon parameter. Those IDs can be retrieved from the following lists: 
 
 | ID | Icons                          |
