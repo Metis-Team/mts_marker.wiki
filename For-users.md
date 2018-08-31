@@ -10,12 +10,12 @@ We use CBA Keybindings (more infos about it [here](https://github.com/CBATeam/CB
 **Beware that the 3DEN editor uses the default keybinds even if you changed them in CBA!**  
 Default keybinds:  
 
-| Action        | Key         |
-|---------------|-------------|
-| Create marker | SHIFT + LMB |
-| Delete marker | DELETE      |
-| Move marker   | ALT + LMB   |
-| Edit marker   | SHIFT + E   |
+| Action        | Key                     |
+|---------------|-------------------------|
+| Create marker | SHIFT + LMB             |
+| Delete marker | DELETE                  |
+| Move marker   | ALT + LMB (Drag&Drop)   |
+| Edit marker   | SHIFT + E               |
 
 ### Disclaimer
 Our mod only provides the ability to create military symbols.  
