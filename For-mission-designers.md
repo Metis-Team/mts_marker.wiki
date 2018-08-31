@@ -8,13 +8,17 @@ To make our lives easier, we hardcoded the keybinds in 3DEN. The keybinds are th
 We provide a number of public functions for using our markers.  
 For more information about the function itself and its parameters, you can read more about it in the header of every function.
 
-| Function                                                                                                                                            | Description                                               |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
-| [mts_markers_fnc_createMarker](../blob/release/addons/markers/functions/fnc_createMarker.sqf)                 | Create marker with given channel locality. Returns the marker prefix.               |
-| [mts_markers_fnc_deleteMarker](../blob/release/addons/markers/functions/fnc_deleteMarker.sqf)                  | Delete marker based on channel of origin.                                           |
-| [mts_markers_fnc_setMarkerPos](../blob/release/addons/markers/functions/fnc_setMarkerPos.sqf)                 | Move marker & broadcast based on channel of origin.        |
+| Function                                                                                                    | Description                                                                                           |
+|-------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| [mts_markers_fnc_createMarker](../blob/release/addons/markers/functions/fnc_createMarker.sqf)               | Create marker with given channel locality. Returns the marker prefix.                                 |
+| [mts_markers_fnc_deleteMarker](../blob/release/addons/markers/functions/fnc_deleteMarker.sqf)               | Delete marker based on channel of origin.                                                             |
+| [mts_markers_fnc_setMarkerPos](../blob/release/addons/markers/functions/fnc_setMarkerPos.sqf)               | Move marker & broadcast based on channel of origin.                                                   |
+| [mts_markers_fnc_isMtsMarker](../blob/release/addons/markers/functions/fnc_isMtsMarker.sqf)                 | Returns 0 if it's not a Metis marker, 1 if it's a editable marker or 2 if it's a non-editable marker. |
+| [mts_markers_fnc_getBroadcastChannel](../blob/release/addons/markers/functions/fnc_getBroadcastChannel.sqf) | Retrieves the original broadcast channel of a marker.                                                 |
 
 ### Broadcast channel
+The function createMarker needs a broadcast channel which is being used to send the marker to specific amount of players and for the changing of the transparency depending on the channel.  
+Non-editable, 3DEN or local (ID: -1) markers are always opaque and will therefore not change the transparency depending on the channel.
 
 | Channel/Broadcast options   | Broadcast targets                                                                   |
 |-----------------------------|-------------------------------------------------------------------------------------|
