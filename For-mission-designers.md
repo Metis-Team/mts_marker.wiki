@@ -1,5 +1,5 @@
 As a mission designer/scripter you have the ability to create global markers in the 3DEN editor.  
-These created markers aren't editable by default for any player ingame.
+These created markers aren't editable by default for any player ingame and are always opaque regardless of the channel.
 
 ### Keybinds
 To make our lives easier, we hardcoded the keybinds in 3DEN. The keybinds are the default CBA keybinds listed [here](../wiki/For-users#cba-keybinding).
