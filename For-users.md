@@ -17,6 +17,12 @@ Default keybinds:
 | Move marker   | ALT + LMB (Drag&Drop)   |
 | Edit marker   | SHIFT + E               |
 
+### Behavior
+If you **create** a marker it will be distributed through the channel you selected. If you're intrested who will get the marker, you can find more about it [here](For-mission-designers#broadcast-channel).  
+The **moving or deletion** of a marker will be updated based on the channel the marker was created. That means if you create a marker in the group channel and then move or delete it, every player in your group will get the update.  
+Now, if someone in your group leaves the group then he will still see the marker but won't get updates anymore which means the marker will stay even if you move or delete it, the same principal applies to the player who left the group. You could say that the one marker duplicated and both became independent.  
+If you **edit** a marker it will behave the same as deleting and then creating a new marker on the same position.  
+
 ### Disclaimer
 Our mod only provides the ability to create military symbols.  
 We do **not** verify the correctness of given combination of icon and modifiers.
