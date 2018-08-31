@@ -14,6 +14,18 @@ For more information about the function itself and its parameters, you can read 
 | [mts_markers_fnc_deleteMarker](../blob/release/addons/markers/functions/fnc_deleteMarker.sqf)                  | Delete marker based on channel of origin.                                           |
 | [mts_markers_fnc_setMarkerPos](../blob/release/addons/markers/functions/fnc_setMarkerPos.sqf)                 | Move marker & broadcast based on channel of origin.        |
 
+### Broadcast channel
+
+| Channel/Broadcast options   | Broadcast targets                                                                   |
+|-----------------------------|-------------------------------------------------------------------------------------|
+| Global (ID: 0)              | Broadcast to every human player on the server (excluding HC).                       |
+| Side (ID: 1)                | Broadcast to every player which is on the same side as the initiator.               |
+| Command (ID: 2)             | Broadcast to every group leader which is also on the same side as the initiator.    |
+| Group (ID: 3)               | Broadcast to every player in the group where the initiator is a member of.          |
+| Vehicle (ID: 4)             | Broadcast to every player in the vehicle of the initiator.                          |
+| Direct (ID: 5)              | Broadcast to every player which is max. 40 meters in the vicinity of the initiator. |
+| Local (ID: -1; script only) | Broadcast only to the initiator.                                                    |
+
 ### Icon, Modifier and Echolon lists
 For functions like createMarker, IDs are needed for the modifier or echelon parameter. Those IDs can be retrieved from the following lists: 
 
