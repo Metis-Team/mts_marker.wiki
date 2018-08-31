@@ -37,12 +37,12 @@ For functions like createMarker, IDs are needed for the modifier or echelon para
 |----|--------------------------------|
 | 0  | Empty (No marker)              |
 | 1  | Infantry                       |
-| 2  | Infantry Mechanized            |
-| 3  | Infantry Motorized             |
+| 2  | Mechanized Infantry            |
+| 3  | Motorized Infantry             |
 | 4  | Armor                          |
 | 5  | Anti Armor                     |
-| 6  | Anti Armor Armored             |
-| 7  | Anti Armor Motorized           |
+| 6  | Armored Anti Armor             |
+| 7  | Motorized Anti Armor           |
 | 8  | Maintenance                    |
 | 9  | Air Defence                    |
 | 10 | Air Defence Missile            |
@@ -57,8 +57,8 @@ For functions like createMarker, IDs are needed for the modifier or echelon para
 | 19 | Mortar                         |
 | 20 | Tracked Mortar                 |
 | 21 | Reconnaissance                 |
-| 22 | Reconnaissance Armored         |
-| 23 | Reconnaissance Motorized       |
+| 22 | Armored Reconnaissance         |
+| 23 | Motorized Reconnaissance       |
 | 24 | Surface-Surface Missile        |
 | 25 | CBRN Defence                   |
 | 26 | Military Intelligence          |
