@@ -31,7 +31,7 @@ If you **edit** a marker it will behave the same as deleting and then creating a
 
 ### Disclaimer
 Our mod only provides the ability to create military symbols.  
-We do **not** verify the correctness of given combination of icon and modifiers.
+We do **not** verify the correctness of given combinations of icon and modifiers.
 For correct military symbols please refer to the *APP-6(C)* regulation.
 
 Following modifier restriction apply to:
