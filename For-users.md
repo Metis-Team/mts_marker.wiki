@@ -1,4 +1,6 @@
-Our PR Manager wouldn't write the wiki page for us, so we need to do it ourselves.
+Our PR Manager wouldn't write the wiki page for us, so we need to do it ourselves.  
+
+Hint: You also can create markers in the briefing.
 
 ### Requirements
 You need the latest version of [CBA_A3](https://github.com/CBATeam/CBA_A3/releases).  
