@@ -4,6 +4,10 @@ These created markers aren't editable by default for any player ingame and are a
 ### Keybinds
 To make our lives easier, we hardcoded the keybinds in 3DEN. The keybinds are the default CBA keybinds listed [here](../wiki/For-users#cba-keybinding).
 
+### Mission dependencies
+Our mod makes no dependencies on missions. That means that you can create mission marker, remove the mod and still play the mission (but the markers won't be visible). If you add the mod again, all already placed markers will be visible again.  
+Also major changes in e.g. config classnames of markers will have no impact on missions as long as the IDs of icons, modifier or echelons don't change (which they probably won't).
+
 ### Functions
 We provide a number of public functions for using our markers.  
 For more information about the function itself and its parameters, you can read more about them in the header of every function.
