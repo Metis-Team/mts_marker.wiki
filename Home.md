@@ -1,5 +1,5 @@
 # Metis Marker
-Create NATO joint military symbols after the *APP-6(C)* regulation.
+NATO joint military symbols according to *APP-6(C)*.
 
 ### Contents:
 - [For users](../wiki/For-users)
