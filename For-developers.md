@@ -46,7 +46,7 @@ cd "[location of the Metis Marker project]\tools"
 Execute `setup.py` to create symbolic links to P-drive and Arma 3 directory required for building.
 
 
-Should the script fail, you can create the required links manually. First, create `z` folders both in your Arma 3 directory and on your P-drive. Then run the following commands as admin, replacing the text in brackets with the appropriate paths:
+You can create the required links manually, should the script fail. First, create `z` folders both in your Arma 3 directory and on your P-drive. Then run the following commands as admin, replacing the text in brackets with the appropriate paths:
 
 ```bat
 mklink /J "[Arma 3 installation folder]\z\mts" "[location of the Metis Marker project]"
@@ -58,7 +58,7 @@ Then, copy the `cba` folder from the `tools` folder to `P:\x\cba`. Create the `x
 
 ## 4.2 Creating a Test Build
 
-To create a development build of Metis Marker to test changes or to debug something, run the `build.py` file in the `tools` folder. This will populate the `addons` folder with binarized PBOs. These PBOs still point to the source files in their respective folders however, which allows you to use [file patching](#file-patching). This also means that you cannot distribute this build to others.
+To create a development build of Metis Marker to test changes or to debug something, run the `build.py` file in the `tools` folder. This will populate the `addons` folder with binarized PBOs. These PBOs however still point to the source files in their respective folders, which allows you to use [file patching](#file-patching). This also means that you cannot distribute this build to others.
 
 To start the game using this build, you can use the following modline:
 
@@ -129,6 +129,6 @@ All functions in module with `DISABLE_COMPILE_CACHE` line can be recompiled with
 
 Files must exist in the built PBOs for file patching to work. If you create a new file you must rebuild the PBO or Arma will not find it in your file paths.
 
-Configs are not patched during run time, only at load time. You do not have to rebuild a PBO to make config changes, just restart Arma. You can get around this though if you are on the dev branch of Arma 3 and running the [diagnostic exe](https://community.bistudio.com/wiki/Arma_3_Diagnostics_Exe). That includes `diag_mergeConfigFile` which takes a full system path (as in `diag_mergeConfigFile  ["p:\z\mts\addons\my_module\config.cpp"]`) and allows you selectively reload config files.
+Configs are not patched during run time, only at load time. You do not have to rebuild a PBO to make config changes, just restart Arma. You can get around this though if you are on the dev branch of Arma 3 and running the [diagnostic exe](https://community.bistudio.com/wiki/Arma_3_Diagnostics_Exe). That includes `diag_mergeConfigFile` which takes a full system path (as in `diag_mergeConfigFile  ["p:\z\mts\addons\my_module\config.cpp"]`) and allows you to selectively reload config files.
 
-If you need to add/remove files, then you'll need to run `build.py` again without the game running, and restart. That is all that is required to add new files for further use in testing.
+If you need to add/remove files, then you'll need to run `build.py` again while the game is not running. That is all that is required to add new files for further use in testing.
