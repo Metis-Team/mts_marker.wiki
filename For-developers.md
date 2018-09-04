@@ -23,14 +23,14 @@ This page describes how you can setup your development environment for Metis Mar
 
 Metis Marker uses macros to simplify things and give the developer access to a better debug process, which requires a stricter build environment. Additionally, Mikero’s Tools are stricter and report more errors than AddonBuilder does. The structure of this development environment also allows for [file patching](#7-file-patching), which is very useful for debugging.
 
-Not offering .exes for the Python scripts we use allows us to make easy changes without the hassle of compiling self-extracting exes all the time.
+Not offering .exes for the Python scripts we use, allows us to make easy changes without the hassle of compiling self-extracting .exes all the time.
 
 
 ## 3. Getting Source Code
 
 To actually get the Metis Marker source code on your machine, it is recommended that you use Git. Tutorials for this are all around the web, and it allows you to track your changes and easily update your local copy.
 
-If you just want to create a quick and dirty build, you can also directly download the source code using the "Download ZIP" button on the front page of the Gitea repo.
+If you just want to create a quick and dirty build, you can also directly download the source code using the "Download ZIP" button on the front page of the Github repo.
 
 
 ## 4. Setup and Building
