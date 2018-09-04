@@ -1,16 +1,16 @@
 As a mission designer/scripter you have the ability to create global markers in the 3DEN editor.  
-These created markers aren't editable by default for any player ingame and are always opaque regardless of the channel.
+By default these markers cannot be edited by any player ingame and are always opaque regardless of the channel.
 
 ### Keybinds
 To make our lives easier, we hardcoded the keybinds in 3DEN. The keybinds are the default CBA keybinds listed [here](../wiki/For-users#cba-keybinding).
 
 ### Mission dependencies
-Our mod makes no dependencies on missions. That means that you can create mission marker, remove the mod and still play the mission (but the markers won't be visible). If you add the mod again, all already placed markers will be visible again.  
-Also major changes in e.g. config classnames of markers will have no impact on missions as long as the IDs of icons, modifier or echelons don't change (which they probably won't).
+Our mod makes no dependencies on missions. That means that you can create mission markers, remove the mod and still play the mission (but the markers won't be visible). If you add the mod again, all already placed markers will be visible again.  
+Also major changes in e.g. config classnames of markers will have no impact on missions as long as the IDs of icons, modifiers or echelons don't change (which they probably won't).
 
 ### Functions
 We provide a number of public functions for using our markers.  
-For more information about the function itself and its parameters, you can read more about them in the header of every function.
+For more information about the functions itself and its parameters, you can read more about them in the header of every function.
 
 | Function                                                                                                    | Description                                                                                           |
 |-------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -21,7 +21,7 @@ For more information about the function itself and its parameters, you can read 
 | [mts_markers_fnc_getBroadcastChannel](../blob/release/addons/markers/functions/fnc_getBroadcastChannel.sqf) | Retrieves the original broadcast channel ID of a marker.                                                 |
 
 ### Broadcast channel
-The function createMarker needs a broadcast channel which is being used to send the marker to specific amount of players and for the changing of the transparency depending on the channel.  
+The function *createMarker* needs a broadcast channel which is being used to send the marker to specific players and to change the transparency depending on the channel.  
 Non-editable, 3DEN or local (ID: -1) markers are always opaque and will therefore not change the transparency depending on the channel.
 
 | Channel/Broadcast options   | Broadcast targets                                                                   |
@@ -31,11 +31,11 @@ Non-editable, 3DEN or local (ID: -1) markers are always opaque and will therefor
 | Command (ID: 2)             | Broadcast to every group leader which is also on the same side as the initiator.    |
 | Group (ID: 3)               | Broadcast to every player in the group where the initiator is a member of.          |
 | Vehicle (ID: 4)             | Broadcast to every player in the vehicle of the initiator.                          |
-| Direct (ID: 5)              | Broadcast to every player which is max. 40 meters in the vicinity of the initiator. |
+| Direct (ID: 5)              | Broadcast to every player which is within 40 meters of the initiator.               |
 | Local (ID: -1; script only) | Broadcast only to the initiator.                                                    |
 
 ### Icon, Modifier and Echolon IDs
-For functions like createMarker, IDs are needed for the modifier or echelon parameter. Those IDs can be retrieved from the following lists: 
+For functions like *createMarker*, IDs are needed for the modifier or echelon parameter. Those IDs can be retrieved from the following lists: 
 
 | ID | Icons                          |
 |----|--------------------------------|
