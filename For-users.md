@@ -3,15 +3,17 @@ You need the latest version of [CBA_A3](https://github.com/CBATeam/CBA_A3/releas
 
 ### CBA Keybinding
 We use CBA Keybindings ([click here](https://github.com/CBATeam/CBA_A3/wiki/Keybinding) for more info).  
-**Beware that the 3DEN editor uses the default keybinds even if you changed them in CBA!**  
+**Beware that the 3DEN editor uses its own keybindings, even if you change them in CBA Keybindings!**  
 Default keybinds:  
 
-| Action        | Key                     |
-|---------------|-------------------------|
-| Create marker | SHIFT + LMB             |
-| Delete marker | DELETE                  |
-| Move marker   | ALT + LMB (Drag&Drop)   |
-| Edit marker   | SHIFT + E               |
+| Action        | CBA Keybinding (changeable) | 3DEN Editor           |
+|---------------|-----------------------------|-----------------------|
+| Create marker | SHIFT + LMB                 | SHIFT + LMB           |
+| Delete marker | DELETE                      | DELETE                |
+| Move marker   | ALT + LMB (Drag&Drop)       | ALT + LMB (Drag&Drop) |
+| Edit marker   | SHIFT + E                   | SHIFT + E             |
+| Copy marker   | CTRL + C                    | SHIFT + C             |
+| Paste marker  | CTRL + V                    | SHIFT + V             |
 
 ### Behavior
 We tried to maintain the ArmA vanilla behavior of markers but also changed it a bit to suit our standard of realism. In the following text we want to clarify our change in behavior.  

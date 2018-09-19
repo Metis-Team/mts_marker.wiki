@@ -4,7 +4,7 @@ By default these markers cannot be edited by any player ingame and are always op
 Beware that markers do **not** appear if the mission is **not** saved!
 
 ### Keybinds
-To make our lives easier, we hardcoded the keybinds in 3DEN. The keybinds are the default CBA keybinds listed [here](../wiki/For-users#cba-keybinding).
+To make our lives easier, we hardcoded the keybinds in 3DEN. The keybinds are listed [here](../wiki/For-users#cba-keybinding).
 
 ### Mission dependencies
 Our mod makes no dependencies on missions. That means that you can create mission markers, remove the mod and still play the mission (but the markers won't be visible). If you add the mod again, all already placed markers will be visible again.  
