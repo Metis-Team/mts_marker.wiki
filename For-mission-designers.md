@@ -74,6 +74,14 @@ For functions like *createMarker*, IDs are needed for the modifier or echelon pa
 | 30 | Medical                        |
 | 31 | Supply                         |
 | 32 | Transportation                 |
+| 33 | Amphibious Infantry            |
+| 34 | Amphibious Armor               |
+| 35 | Amphibious Reconnaissance      |
+| 36 | Naval                          |
+| 37 | Combined Arms                  |
+| 38 | Joint Fire Support             |
+| 39 | Special Forces                 |
+| 40 | Special Operation Forces       |
 ***
 | ID | Modifier 1               |
 |----|--------------------------|
@@ -84,6 +92,8 @@ For functions like *createMarker*, IDs are needed for the modifier or echelon pa
 | 4  | Multiple Rocket Launcher |
 | 5  | Single Rocket Launcher   |
 | 6  | Sniper                   |
+| 7  | Headquarters (Element)   |
+| 8  | Naval                    |
 ***
 | ID | Modifier 2        |
 |----|-------------------|
