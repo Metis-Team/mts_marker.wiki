@@ -21,12 +21,14 @@ We tried to maintain the ArmA vanilla behavior of markers but also changed it a 
 
 If you **create** a marker it will be distributed through the channel you selected. If you're intrested who can see the marker, you can find more about it [here](For-mission-designers#broadcast-channel).  
 
-**Moving or deleting** of a marker will be updated based on the channel the marker was created. That means if you create a marker in the group channel and then move or delete it, it will be updated for every player in that group.  
+**Moving or deleting** a marker will be updated based on the channel the marker was created. That means if you create a marker in the group channel and then move or delete it, it will be updated for every player in that group.  
 Now, if someone leaves your group then the group marker will not be updated for him anymore. The same applies the other way around. It's like the marker is being duplicated and both became independent.  
 If that player joins the group again, he will get updates on the marker from that time on again but changes that were made while that player wasn't in the group are not being transferred.    
 That behavior differs from ArmA vanilla. In ArmA vanilla deleting a marker in any channel results in a global deletion.
 
 If you **edit** a marker it will behave the same as deleting and then creating a new marker on the same position.  
+
+By **copying and pasting** a marker, a new marker will be created in the channel you're currently in. It's also possible to copy 3DEN/non-editable markers. The pasted marker will be editable.
 
 ### Disclaimer
 Our mod only provides the ability to create military symbols.  
