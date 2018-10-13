@@ -4,7 +4,8 @@ You need the latest version of [CBA_A3](https://github.com/CBATeam/CBA_A3/releas
 ### CBA Keybinding
 We use CBA Keybindings ([click here](https://github.com/CBATeam/CBA_A3/wiki/Keybinding) for more info).  
 **Beware that the 3DEN editor uses its own keybindings, even if you change them in CBA Keybindings!**  
-Default keybinds:  
+
+Default keybindings:  
 
 | Action        | CBA Keybinding (changeable) | 3DEN Editor           |
 |---------------|-----------------------------|-----------------------|
