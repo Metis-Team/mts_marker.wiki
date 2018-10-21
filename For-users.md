@@ -16,6 +16,14 @@ Default keybindings:
 | Copy marker   | CTRL + C                    | SHIFT + C             |
 | Paste marker  | CTRL + V                    | SHIFT + V             |
 
+### CBA Settings
+We also use CBA Setting ([click here](https://github.com/CBATeam/CBA_A3/wiki/CBA-Settings-System) for more info).  
+
+**Options:**
+- **Save Last Selection:**  
+  - By default deactivated
+  - Remembers the last created marker. On next creation all data from the previous marker is selected.
+
 ### Behavior
 We tried to maintain the ArmA vanilla behavior of markers but also changed it a bit to suit our standard of realism. In the following text we want to clarify our change in behavior.  
 
