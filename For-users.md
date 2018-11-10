@@ -28,7 +28,7 @@ We also use CBA Setting ([click here](https://github.com/CBATeam/CBA_A3/wiki/CBA
   - Opens Presets window when the marker interface is being opened.
 
 ### Presets
-Since [update 1.2.0](../mts_marker/releases/tag/v1.2.0.181110) we added Presets. Presets allow you to save your assembled marker combination to the profile which means that they are even accessible after game restart.  
+Since [update 1.2.0](../releases/tag/v1.2.0.181110) we added Presets. Presets allow you to save your assembled marker combination to the profile which means that they are even accessible after game restart.  
 To **save** a preset simply assemble the marker you want to save and give it a name (you are allowed to use dublicate names).  
 To **load** a preset, you can either select the preset and press the load button or double klick the selected preset.  
 We even included a search bar for your comfort.
