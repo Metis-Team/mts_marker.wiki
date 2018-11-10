@@ -23,6 +23,9 @@ We also use CBA Setting ([click here](https://github.com/CBATeam/CBA_A3/wiki/CBA
 - **Save Last Selection:**  
   - By default deactivated
   - Remembers the last created marker. On next creation all data from the previous marker is selected.
+- **Show Presets window by default:**  
+  - By default deactivated
+  - Opens Presets window when the marker interface is being opened.
 
 ### Behavior
 We tried to maintain the ArmA vanilla behavior of markers but also changed it a bit to suit our standard of realism. In the following text we want to clarify our change in behavior.  
