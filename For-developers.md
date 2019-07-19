@@ -132,3 +132,17 @@ Files must exist in the built PBOs for file patching to work. If you create a ne
 Configs are not patched during run time, only at load time. You do not have to rebuild a PBO to make config changes, just restart Arma. You can get around this though if you are on the dev branch of Arma 3 and running the [diagnostic exe](https://community.bistudio.com/wiki/Arma_3_Diagnostics_Exe). That includes `diag_mergeConfigFile` which takes a full system path (as in `diag_mergeConfigFile  ["p:\z\mts\addons\my_module\config.cpp"]`) and allows you to selectively reload config files.
 
 If you need to add/remove files, then you'll need to run `build.py` again while the game is not running. That is all that is required to add new files for further use in testing.
+
+# Steps before release:
+1. Merge all wanted Pull-Requests into Master branch
+2. Merge Master branch into Release branch
+3. Commit/bump up version number in Release branch
+4. Build Mod (look up I.)
+5. Cherry-pick commit (2.) to Master branch
+6. Push your local Master and Release branch 
+7. Create Release based on Release branch
+    1. Titel: Version 1.x.x
+    2. Tag: v1.x.x.buildDate
+
+I. For building the mod:  
+python make.py version force checkexternal release
