@@ -9,7 +9,7 @@ Default keybindings:
 
 | Action        | CBA Keybinding (changeable) | 3DEN Editor           |
 |---------------|-----------------------------|-----------------------|
-| Create marker | SHIFT + LMB                 | SHIFT + LMB           |
+| Create marker | SHIFT + LMB                 | AltGr (since 1.2.1)   |
 | Delete marker | DELETE                      | DELETE                |
 | Move marker   | ALT + LMB (Drag&Drop)       | ALT + LMB (Drag&Drop) |
 | Edit marker   | SHIFT + E                   | SHIFT + E             |
