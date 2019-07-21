@@ -138,7 +138,7 @@ If you need to add/remove files, then you'll need to run `build.py` again while 
 2. Merge Master branch into Release branch
 3. Commit/bump up version number in Release branch
 4. Build Mod (look up I.)
-5. Cherry-pick commit (2.) to Master branch
+5. Cherry-pick commit (3.) to Master branch
 6. Push your local Master and Release branch 
 7. Create Release based on Release branch
     1. Titel: Version 1.x.x
