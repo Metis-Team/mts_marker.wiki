@@ -82,6 +82,7 @@ For functions like *createMarker*, IDs are needed for the modifier or echelon pa
 | 38 | Joint Fire Support             |
 | 39 | Special Forces                 |
 | 40 | Special Operation Forces       |
+| 41 | Radar                          |
 ***
 | ID | Modifier 1               |
 |----|--------------------------|
@@ -94,6 +95,7 @@ For functions like *createMarker*, IDs are needed for the modifier or echelon pa
 | 6  | Sniper                   |
 | 7  | Headquarters (Element)   |
 | 8  | Naval                    |
+| 9  | Radar                    |
 ***
 | ID | Modifier 2        |
 |----|-------------------|
