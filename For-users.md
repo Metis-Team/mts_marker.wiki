@@ -36,7 +36,7 @@ We even included a search bar for your comfort.
 ### Behavior
 We tried to maintain the ArmA vanilla behavior of markers but also changed it a bit to suit our standard of realism. In the following text we want to clarify our change in behavior.  
 
-If you **create** a marker it will be distributed through the channel you selected. If you're intrested who can see the marker, you can find more about it [here](For-mission-designers#broadcast-channel).  
+If you **create** a marker it will be distributed through the channel you selected. If you're interested who can see the marker, you can find more about it [here](For-mission-designers#broadcast-channel).  
 
 **Moving or deleting** a marker will be updated based on the channel the marker was created. That means if you create a marker in the group channel and then move or delete it, it will be updated for every player in that group.  
 Now, if someone leaves your group then the group marker will not be updated for him anymore. The same applies the other way around. It's like the marker is being duplicated and both became independent.  
