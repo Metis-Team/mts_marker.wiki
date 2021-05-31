@@ -3,18 +3,19 @@ You need the latest version of [CBA_A3](https://github.com/CBATeam/CBA_A3/releas
 
 ### CBA Keybinding
 We use CBA Keybindings ([click here](https://github.com/CBATeam/CBA_A3/wiki/Keybinding) for more info).  
-**Beware that the 3DEN editor uses its own keybindings, even if you change them in CBA Keybindings!**  
+Since [update 1.3.0](../releases/tag/v1.3.0.210531) you can change the keybinds for the 3DEN editor.
+**When assigning keybinds for the 3DEN editor, beware that not all non-standard keybinds are supported!**  
 
 Default keybindings:  
 
-| Action        | CBA Keybinding (changeable) | 3DEN Editor           |
-|---------------|-----------------------------|-----------------------|
-| Create marker | SHIFT + LMB                 | AltGr (since 1.2.1)   |
-| Delete marker | DELETE                      | DELETE                |
-| Move marker   | ALT + LMB (Drag&Drop)       | ALT + LMB (Drag&Drop) |
-| Edit marker   | SHIFT + E                   | SHIFT + E             |
-| Copy marker   | CTRL + C                    | SHIFT + C             |
-| Paste marker  | CTRL + V                    | SHIFT + V             |
+| Action        | CBA Keybinding (changeable) | 3DEN Editor (changeable) |
+|---------------|-----------------------------|--------------------------|
+| Create marker | SHIFT + LMB                 | AltGr (since 1.2.1)      |
+| Delete marker | DELETE                      | DELETE                   |
+| Move marker   | ALT + LMB (Drag&Drop)       | ALT + LMB (Drag&Drop)    |
+| Edit marker   | SHIFT + E                   | SHIFT + E                |
+| Copy marker   | CTRL + C                    | SHIFT + C                |
+| Paste marker  | CTRL + V                    | SHIFT + V                |
 
 ### CBA Settings
 We also use CBA Setting ([click here](https://github.com/CBATeam/CBA_A3/wiki/CBA-Settings-System) for more info).  
