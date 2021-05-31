@@ -3,7 +3,7 @@ You need the latest version of [CBA_A3](https://github.com/CBATeam/CBA_A3/releas
 
 ### CBA Keybinding
 We use CBA Keybindings ([click here](https://github.com/CBATeam/CBA_A3/wiki/Keybinding) for more info).  
-Since [update 1.3.0](../releases/tag/v1.3.0.210531) you can change the keybinds for the 3DEN editor.
+Since [update 1.3.0](../releases/tag/v1.3.0.210531) you can change the keybinds for the 3DEN editor.  
 **When assigning keybinds for the 3DEN editor, beware that not all non-standard keybinds are supported!**  
 
 Default keybindings:  
