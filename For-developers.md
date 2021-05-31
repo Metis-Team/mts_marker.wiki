@@ -145,4 +145,7 @@ If you need to add/remove files, then you'll need to run `build.py` again while 
     2. Tag: v1.x.x.buildDate
 
 I. For building the mod:  
-python make.py version force checkexternal release
+I. For building the mod:  
+```
+py make.py version force release
+```
