@@ -27,6 +27,9 @@ We also use CBA Setting ([click here](https://github.com/CBATeam/CBA_A3/wiki/CBA
 - **Show Presets window by default:**  
   - By default deactivated
   - Opens Presets window when the marker interface is being opened.
+- **Use Arma colors** (update 1.4.0)
+  - By default deactivated (Use APP-6(C) colors)
+  - Use Arma colors instead of APP-6(C) colors.
 
 ### Presets
 Since [update 1.2.0](../releases/tag/v1.2.0.181110) we added Presets. Presets allow you to save your assembled marker combination to the profile which means that they are even accessible after game restart.  
