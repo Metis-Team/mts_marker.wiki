@@ -27,7 +27,7 @@ We also use CBA Setting ([click here](https://github.com/CBATeam/CBA_A3/wiki/CBA
 - **Show Presets window by default:**  
   - By default deactivated
   - Opens Presets window when the marker interface is being opened.
-- **Use Arma colors** (update 1.4.0)
+- **Use Arma colors** ([update 1.4.0](../releases/tag/v1.4.0.220228))
   - By default deactivated (Use APP-6(C) colors)
   - Use Arma colors instead of APP-6(C) colors.
 
