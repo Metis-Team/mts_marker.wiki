@@ -96,6 +96,8 @@ For functions like *createMarker*, IDs are needed for the modifier or echelon pa
 | 7  | Headquarters (Element)   |
 | 8  | Naval                    |
 | 9  | Radar                    |
+| 10 | Bridging                 |
+| 11 | MEDEVAC                  |
 ***
 | ID | Modifier 2        |
 |----|-------------------|
@@ -107,6 +109,7 @@ For functions like *createMarker*, IDs are needed for the modifier or echelon pa
 | 5  | Mountain          |
 | 6  | VSTOL             |
 | 7  | Wheeled           |
+| 8  | Towed             |
 ***
 | ID | Group size/Echelon|
 |----|-------------------|
