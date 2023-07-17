@@ -19,8 +19,16 @@ For more information about the functions itself and its parameters, you can read
 | [mts_markers_fnc_createMarker](../blob/release/addons/markers/functions/fnc_createMarker.sqf)               | Create marker with given channel locality. Returns the marker prefix.                                 |
 | [mts_markers_fnc_deleteMarker](../blob/release/addons/markers/functions/fnc_deleteMarker.sqf)               | Delete marker based on channel of origin.                                                             |
 | [mts_markers_fnc_setMarkerPos](../blob/release/addons/markers/functions/fnc_setMarkerPos.sqf)               | Move marker & broadcast based on channel of origin.                                                   |
+| [mts_markers_fnc_getMarkerPos](../blob/release/addons/markers/functions/fnc_getMarkerPos.sqf)               | Returns marker position.                                                                              |
 | [mts_markers_fnc_isMtsMarker](../blob/release/addons/markers/functions/fnc_isMtsMarker.sqf)                 | Returns 0 if it's not a Metis marker, 1 if it's a editable marker or 2 if it's a non-editable marker. |
-| [mts_markers_fnc_getBroadcastChannel](../blob/release/addons/markers/functions/fnc_getBroadcastChannel.sqf) | Retrieves the original broadcast channel ID of a marker.                                                 |
+| [mts_markers_fnc_getBroadcastChannel](../blob/release/addons/markers/functions/fnc_getBroadcastChannel.sqf) | Retrieves the original broadcast channel ID of a marker.                                              |
+| [mts_markers_fnc_getAllMarkers](../blob/release/addons/markers/functions/fnc_getAllMarkers.sqf)             | Returns all local editable and non-editable Metis marker on the map.                                  |
+| [mts_markers_fnc_setMarkerScale](../blob/release/addons/markers/functions/fnc_setMarkerScale.sqf)           | Set new marker scale/size & broadcast based on channel of origin.                                     |
+| [mts_markers_fnc_getMarkerScale](../blob/release/addons/markers/functions/fnc_getMarkerScale.sqf)           | Returns the scale/size of the given marker (similar to Arma's getMarkerSize command).                 |
+| [mts_markers_fnc_setMarkerAlpha](../blob/release/addons/markers/functions/fnc_setMarkerAlpha.sqf)           | Sets the transparency (alpha) value of given marker & broadcast based on channel of origin.           |
+| [mts_markers_fnc_getMarkerAlpha](../blob/release/addons/markers/functions/fnc_getMarkerAlpha.sqf)           | Returns the alpha value of the given marker (similar to Arma's markerAlpha command).                  |
+| [mts_markers_fnc_getPlayerUID](../blob/release/addons/markers/functions/fnc_getPlayerUID.sqf)               | Returns PlayerUID from marker prefix.                                                                 |
+| [mts_markers_fnc_getMarkerConfig](../blob/release/addons/markers/functions/fnc_getMarkerConfig.sqf)         | Returns the configuration of the marker.                                                              |
 
 ### Broadcast channel
 The function *createMarker* needs a broadcast channel which is being used to send the marker to specific players and to change the transparency depending on the channel.  
