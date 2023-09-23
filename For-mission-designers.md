@@ -44,6 +44,10 @@ Non-editable, 3DEN or local (ID: -1) markers are always opaque and will therefor
 | Direct (ID: 5)              | Broadcast to every player which is within 40 meters of the initiator.               |
 | Local (ID: -1; script only) | Broadcast only to the initiator.                                                    |
 
+### :warning: Server side function execution
+If you want to create, modify or delete markers on the server, you have to call the functions on players. Our functions will not work directly within the server, except for global markers. (Broadcast channel: 0)
+Therefore you should use *remoteExecCall` on one player and use the correct broadcast channel in the parameters.
+
 ### Icon, Modifier and Echolon IDs
 For functions like *createMarker*, IDs are needed for the modifier or echelon parameter. Those IDs can be retrieved from the following lists: 
 
