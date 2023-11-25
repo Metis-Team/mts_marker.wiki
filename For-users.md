@@ -24,7 +24,7 @@ We also use CBA Setting ([click here](https://github.com/CBATeam/CBA_A3/wiki/CBA
 - **Save Last Selection:**  
   - By default deactivated
   - Remembers the last created marker. On next creation all data from the previous marker is selected.
-- **Show Presets window by default:**  
+- <del>**Show Presets window by default:**</del> (removed since update 1.8.0)
   - By default deactivated
   - Opens Presets window when the marker interface is being opened.
 - **Use Arma colors** ([update 1.4.0](../releases/tag/v1.4.0.220228))
