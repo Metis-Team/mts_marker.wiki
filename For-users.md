@@ -29,7 +29,7 @@ We also use CBA Setting ([click here](https://github.com/CBATeam/CBA_A3/wiki/CBA
   - Opens Presets window when the marker interface is being opened.
 - **Use Arma colors** ([update 1.4.0](../releases/tag/v1.4.0.220228))
   - By default deactivated
-  - Use Arma colors instead of APP-6(C) colors.
+  - Use Arma colors instead of APP-6 colors.
 
 ### Presets
 Since [update 1.2.0](../releases/tag/v1.2.0.181110) we added Presets. Presets allow you to save your assembled marker combination to the profile which means that they are even accessible after game restart.  
@@ -54,7 +54,7 @@ By **copying and pasting** a marker, a new marker will be created in the channel
 ### Disclaimer
 Our mod only provides the ability to create military symbols.  
 We do **not** verify the correctness of given combinations of icon and modifiers.
-For correct military symbols please refer to the regulation *APP-6(C)*.
+For correct military symbols please refer to the regulation *APP-6(E)*.
 
 Following modifier restriction apply to:
 
