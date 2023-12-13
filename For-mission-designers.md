@@ -45,8 +45,19 @@ Non-editable, 3DEN or local (ID: -1) markers are always opaque and will therefor
 | Local (ID: -1; script only) | Broadcast only to the initiator.                                                    |
 
 ### :warning: Server side function execution
-If you want to create, modify or delete markers on the server, you have to call the functions on players. Our functions will not work directly within the server, except for global markers. (Broadcast channel: 0)
-Therefore you should use `remoteExecCall` on one player and use the correct broadcast channel in the parameters.
+If you want to create, modify or delete markers on the server, you have to call the functions on the players. Our functions will not work directly within the server, except for global markers (Broadcast channel: 0). Therefore, you should use `remoteExecCall` on one player and use the correct broadcast channel in the parameters.
+
+**Example:** You want to create a marker for a specific side. First you need to pick a player from this side. Execute the `mts_markers_fnc_createMarker` function on the picked player and specify to broadcast over the side channel (`1`).
+```sqf
+private _players = allPlayers;
+private _firstBluforPlayerIndex = _players findIf { side _x isEqualTo west };
+// There are no Blufor players
+if (_firstBluforPlayerIndex < 0) exitWith {};
+private _bluforPlayer = _players select _firstBluforPlayerIndex;
+
+// Create side marker
+[_pos, 1, _editable, _markerParameter] remoteExecCall ["mts_markers_fnc_createMarker", _bluforPlayer];
+```
 
 ### Icon, Modifier and Echolon IDs
 For functions like *createMarker*, IDs are needed for the modifier or echelon parameter. Those IDs can be retrieved from the following lists: 
