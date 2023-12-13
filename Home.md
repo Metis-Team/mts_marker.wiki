@@ -1,5 +1,5 @@
 # Metis Marker
-NATO joint military symbols according to *APP-6(C)*.
+NATO joint military symbols according to *APP-6(E)*.
 
 ### Contents:
 - [For users](../wiki/For-users)
