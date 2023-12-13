@@ -31,7 +31,7 @@ For more information about the functions itself and its parameters, you can read
 | [mts_markers_fnc_getMarkerConfig](../blob/release/addons/markers/functions/fnc_getMarkerConfig.sqf)         | Returns the configuration of the marker.                                                              |
 
 ### Broadcast channel
-The function *createMarker* needs a broadcast channel which is being used to send the marker to specific players and to change the transparency depending on the channel.  
+The `mts_markers_fnc_createMarker` function needs a broadcast channel which is being used to send the marker to specific players and to change the transparency depending on the channel.  
 Non-editable, 3DEN or local (ID: -1) markers are always opaque and will therefore not change the transparency depending on the channel.
 
 | Channel/Broadcast options   | Broadcast targets                                                                   |
