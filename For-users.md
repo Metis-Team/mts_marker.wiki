@@ -1,3 +1,6 @@
+> [!TIP]
+> You also can create markers in the briefing and 3DEN editor.
+
 ### Requirements
 You need the latest version of [CBA_A3](https://github.com/CBATeam/CBA_A3/releases).  
 
@@ -64,5 +67,3 @@ Following modifier restriction apply to:
 | Single Rocket Launcher   | Must be used in conjunction with the field artillery icon.                     |
 | Multiple Rocket Launcher | Must be used in conjunction with the field artillery icon.                     |
 | VSTOL                    | Normally used in conjunction with fixed wing aviation or rotary wing aviation. |
-
-Hint: You also can create markers in the briefing.
