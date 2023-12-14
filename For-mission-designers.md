@@ -1,7 +1,8 @@
 As a mission designer/scripter you have the ability to create global markers in the 3DEN editor.  
 By default these markers cannot be edited by any player ingame and are always opaque regardless of the channel.
 
-> :warning: Beware that markers do **not** appear if the mission is **not** saved!
+> [!WARNING]
+> Beware that markers do **not** appear if the mission is **not** saved!
 
 ### Keybinds
 The keybinds are listed [here](../wiki/For-users#cba-keybinding).
