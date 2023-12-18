@@ -12,7 +12,7 @@ After pressing the keybind, you will be presented with a marker creation menu.
 > [!TIP]
 > You also can create markers in the briefing and 3DEN editor.
 
-*Marker Creation UI Image*
+![Marker Creation UI](https://github.com/Metis-Team/mts_marker/assets/9505872/eb981850-fe11-423b-a501-0ad6a6703984)
 
 The menu is structured in three parts. 
 The left panel ➀ is for configuring the marker itself. 
