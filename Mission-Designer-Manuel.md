@@ -1,17 +1,19 @@
-As a mission designer/scripter you have the ability to create global markers in the 3DEN editor.  
-By default these markers cannot be edited by any player ingame and are always opaque regardless of the channel.
+As a mission designer or scripter you have the ability to create global markers in the 3DEN editor.  
+By default these markers cannot be edited by any player in-game and are always opaque regardless of the channel.
 
 > [!WARNING]
 > Beware that markers do **not** appear if the mission is **not** saved!
 
-### Keybinds
-The keybinds are listed [here](../wiki/For-users#cba-keybinding).
+## Keybinds
 
-### Mission dependencies
+The keybinds are listed [here](../wiki/User-Manuel#cba-keybinding).
+
+## Mission dependencies
+
 Our mod makes no dependencies on missions. That means that you can create mission markers, remove the mod and still play the mission (but the markers won't be visible). If you add the mod again, all already placed markers will be visible again.  
 Also major changes in e.g. config classnames of markers will have no impact on missions as long as the IDs of icons, modifiers or echelons don't change (which they probably won't).
 
-### Functions
+## Functions
 We provide a number of public functions for using our markers.  
 For more information about the functions itself and its parameters, you can read more about them in the header of every function.
 
@@ -31,7 +33,8 @@ For more information about the functions itself and its parameters, you can read
 | [mts_markers_fnc_getPlayerUID](../blob/release/addons/markers/functions/fnc_getPlayerUID.sqf)               | Returns PlayerUID from marker prefix.                                                                 |
 | [mts_markers_fnc_getMarkerConfig](../blob/release/addons/markers/functions/fnc_getMarkerConfig.sqf)         | Returns the configuration of the marker.                                                              |
 
-### Broadcast channel
+## Broadcast channel
+
 The `mts_markers_fnc_createMarker` function needs a broadcast channel which is being used to send the marker to specific players and to change the transparency depending on the channel.  
 Non-editable, 3DEN or local (ID: -1) markers are always opaque and will therefore not change the transparency depending on the channel.
 
@@ -45,7 +48,8 @@ Non-editable, 3DEN or local (ID: -1) markers are always opaque and will therefor
 | Direct (ID: 5)              | Broadcast to every player which is within 40 meters of the initiator.               |
 | Local (ID: -1; script only) | Broadcast only to the initiator.                                                    |
 
-### :warning: Server side function execution
+## :warning: Server side function execution
+
 If you want to create, modify or delete markers on the server, you have to call the functions on the players. Our functions will not work directly within the server, except for global markers (Broadcast channel: 0). Therefore, you should use `remoteExecCall` on one player and use the correct broadcast channel in the parameters.
 
 **Example:** You want to create a marker for a specific side. First you need to pick a player from this side. Execute the `mts_markers_fnc_createMarker` function on the picked player and specify to broadcast over the side channel (`1`).
@@ -60,8 +64,9 @@ private _bluforPlayer = _players select _firstBluforPlayerIndex;
 [_pos, 1, _editable, _markerParameter] remoteExecCall ["mts_markers_fnc_createMarker", _bluforPlayer];
 ```
 
-### Icon, Modifier and Echolon IDs
-For functions like *createMarker*, IDs are needed for the modifier or echelon parameter. Those IDs can be retrieved from the following lists: 
+## Icon, Modifier and Echelon IDs
+
+For functions like `mts_markers_fnc_createMarker`, IDs are needed for the modifier or echelon parameter. Those IDs can be retrieved from the following tables: 
 
 | ID | Icons                          |
 |----|--------------------------------|
@@ -108,7 +113,9 @@ For functions like *createMarker*, IDs are needed for the modifier or echelon pa
 | 40 | Special Operation Forces       |
 | 41 | Radar                          |
 | 42 | Field Artillery Observer       |
-***
+
+---
+
 | ID | Modifier 1               |
 |----|--------------------------|
 | 0  | Empty (No marker)        |
@@ -123,7 +130,9 @@ For functions like *createMarker*, IDs are needed for the modifier or echelon pa
 | 9  | Radar                    |
 | 10 | Bridging                 |
 | 11 | MEDEVAC                  |
-***
+
+---
+
 | ID | Modifier 2        |
 |----|-------------------|
 | 0  | Empty (No marker) |
@@ -135,7 +144,9 @@ For functions like *createMarker*, IDs are needed for the modifier or echelon pa
 | 6  | VSTOL             |
 | 7  | Wheeled           |
 | 8  | Towed             |
-***
+
+---
+
 | ID | Group size/Echelon|
 |----|-------------------|
 | 0  | Empty (No marker) |
