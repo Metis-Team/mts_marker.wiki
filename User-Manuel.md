@@ -139,4 +139,6 @@ Our mod only provides the ability to create military symbols.
 We do **not** verify the correctness of given combinations of icon and modifiers.
 For correct military symbols please refer to the APP-6 standard [[1]](#1).
 
+## References
+
 <a id="1">[1]</a> NATO Standardization Office (NSO). NATO Joint Military Symbology (APP-06 Edition E Version 1). 2023. [Online]. Available: https://nso.nato.int/nso/nsdd/main/standards/ap-details/3169/EN
