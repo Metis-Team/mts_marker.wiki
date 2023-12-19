@@ -15,9 +15,9 @@ After pressing the keybind, you will be presented with a marker creation menu.
 ![Marker Creation UI](https://github.com/Metis-Team/mts_marker/assets/9505872/eb981850-fe11-423b-a501-0ad6a6703984)
 
 The menu is structured in three parts. 
-The left panel ➀/:red_square: is for configuring the marker itself. 
-A preview of your constructed marker is shown in the top right ➁/:blue_square:. 
-All your *Presets* are listed in the bottom right panel ➂/:yellow_square:.
+The left panel ➀ is for configuring the marker itself. 
+A preview of your constructed marker is shown in the top right ➁. 
+All your *Presets* are listed in the bottom right panel ➂.
 
 ### Configuration Panel
 
@@ -27,7 +27,9 @@ The configuration panel layout resembles the shape of a military symbol.
 
 #### Identity
 
-The first option to configure is the identity of the unit you want to represent as a military symbol ➀/:red_square:. The identity reflects the relationship between the viewer and the operational object being monitored. There are four identities available from left to right:
+The first option to configure is the identity of the unit you want to represent as a military symbol ➀. 
+The identity reflects the relationship between the viewer and the operational object being monitored. 
+There are four identities available from left to right:
 - Friendly
 - Hostile
 - Neutral
@@ -35,7 +37,9 @@ The first option to configure is the identity of the unit you want to represent 
 
 A solid line is used when the identity of an entity is certain. 
 
-A dotted line is used when the identity of an entity is uncertain. You can specify that an entity is uncertain by selecting the checkbox left to the identity buttons. The meaning of the identities will change to:
+A dotted line is used when the identity of an entity is uncertain. 
+You can specify that an entity is uncertain by selecting the checkbox left to the identity buttons. 
+The meaning of the identities will change to:
 - Assumed Friend (Uncertain Friendly)
 - Suspect (Uncertain Hostile)
 - Pending (Uncertain Unknown)
@@ -45,11 +49,11 @@ A dotted line is used when the identity of an entity is uncertain. You can speci
 
 #### Icon and Modifier
 
-The icon is the innermost part of a symbol which provides an abstract pictorial or alphanumeric representation of units. Modifiers are used in conjunction with an icon and provide additional information about the icon being displayed. The icon and modifiers can be configured in the center of the frame in the configuration panel ➁/:yellow_square:.
+The icon is the innermost part of a symbol which provides an abstract pictorial or alphanumeric representation of units. Modifiers are used in conjunction with an icon and provide additional information about the icon being displayed. The icon and modifiers can be configured in the center of the frame in the configuration panel ➁.
 
 #### Amplifiers
 
-An amplifier provides optional additional information about the symbol being portrayed and is displayed outside the frame. They are configured in the fields outside the frame ➂/:blue_square:. Following amplifiers are implemented:
+An amplifier provides optional additional information about the symbol being portrayed and is displayed outside the frame. They are configured in the fields outside the frame ➂. Following amplifiers are implemented:
 
 - **Echelon:** The echelon indicator provides a graphic representation of command level and is used to show the element echelon on units.
 - **Direction of Movement:** The direction of movement amplifier is an arrow or staff identifying the direction of movement or intended movement of an entity.
@@ -63,7 +67,9 @@ An amplifier provides optional additional information about the symbol being por
 
 ### Preview Panel
 
-The preview will display the marker which is going to be created. The preview does not include all marker information. The following fields are not displayed:
+The preview will display the marker which is going to be created. 
+The preview does not include all marker information. 
+The following fields are not displayed:
 - Higher Formation
 - Unique Designation
 - Additional Information
