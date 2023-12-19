@@ -1,7 +1,7 @@
-To ensure the compatibility and interoperability of NATO Command and Control (C2) systems and operations, the APP-6 standard was published. It provides building block principles to build military symbols. A military symbols or in case of Arma 3 *markers* are graphical representation of objects, commands, movements, and additional information (including alphanumeric text and colors). These can be observed and readily understood faster than merely text alone. 
+To ensure the compatibility and interoperability of NATO Command and Control (C2) systems and operations, the APP-6 standard[^1] was published. It provides building block principles to build military symbols. A military symbols or in case of Arma 3 *markers* are graphical representation of objects, commands, movements, and additional information (including alphanumeric text and colors). These can be observed and readily understood faster than merely text alone. 
 
 > [!NOTE]
-> Our mod only implements a subset of the APP-6 standard. To be precise, only ground symbols are available. 
+> Our mod only implements a subset of the APP-6 standard[^1]. To be precise, only ground symbols are available. 
 
 ## Marker Creation
 
@@ -45,7 +45,7 @@ The meaning of the identities will change to:
 - Pending (Uncertain Unknown)
 
 > [!NOTE]
-> The APP-6 standard does not define an uncertain neutral entity.
+> The APP-6 standard[^1] does not define an uncertain neutral entity.
 
 #### Icon and Modifier
 
@@ -137,4 +137,6 @@ Options are available in the CBA Settings ([click here](https://github.com/CBATe
 
 Our mod only provides the ability to create military symbols.
 We do **not** verify the correctness of given combinations of icon and modifiers.
-For correct military symbols please refer to the *APP-6* standard.
+For correct military symbols please refer to the APP-6 standard[^1].
+
+[^1]: NATO Standardization Office (NSO). NATO Joint Military Symbology (APP-06 Edition E Version 1). 2023. [Online]. Available: https://nso.nato.int/nso/nsdd/main/standards/ap-details/3169/EN
