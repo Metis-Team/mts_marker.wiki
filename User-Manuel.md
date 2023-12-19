@@ -23,7 +23,7 @@ All your *Presets* are listed in the bottom right panel ➂.
 
 The configuration panel layout resembles the shape of a military symbol.
 
-*Marker Configuration Panel Image*
+![Marker Configuration Panel](https://github.com/Metis-Team/mts_marker/assets/9505872/f79a75a1-7149-4112-b10a-2d3062cd5620)
 
 #### Identity
 
@@ -74,8 +74,6 @@ The content of these fields can be seen in their respective inputs in the config
 ### Presets Panel
 
 Since [update 1.2.0](../releases/tag/v1.2.0.181110) we added *Presets*. Presets allow you to save your assembled marker combination to the profile meaning that they are even accessible after game restart.
-
-*Presets Panel Image*
 
 To **save** a preset simply assemble the marker you want to save and give it a name (you are allowed to use duplicate names). To **load** a preset, you can either select the preset and press the load button or double click the selected preset. We even included a search bar for your comfort.
 
