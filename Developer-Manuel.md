@@ -111,6 +111,6 @@ If the Action fails because of a validation error, this means that a release dra
 
 1. Create icon/modifier markers and place them in the `data/<identity>/mod/` folder
 2. Create icon for the dropdown down entry and place it in the `data/ui/<icon|mod1|mod2>/` folder
-3. Add marker config entry to CfgMarkers (e.g. `CfgMarkers/CfgMarkersBlufor.hpp`): `MARKER(blu,mod,myicon)`
+3. Add marker config entry to CfgMarkers (e.g. `CfgMarkers/CfgMarkersIconsModifier.hpp`): `MARKER(mod,myicon)`
 4. Add icon/modifier to `initMarkervariables.hpp` array
 5. Add stringtable entry with id `str_mts_markers_ui_<icon|mod1|mod2>_<myicon>`
