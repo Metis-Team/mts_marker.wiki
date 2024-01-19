@@ -59,11 +59,11 @@ An amplifier provides optional additional information about the symbol being por
 - **Direction of Movement:** The direction of movement amplifier is an arrow or staff identifying the direction of movement or intended movement of an entity.
 - **Reinforced, Reduced, or Reinforced and Reduced:** These amplifiers are used at division and below levels. The reinforced icon `+` indicates that the capability of one unit has been augmented by the capability of another unit. The reduced icon `-` indicates that the capability of a unit has been reduced by the detachment of one or more of its units. If a unit has been both reinforced and reduced, then the `±` icon is used.
 - **Operational Condition:** An amplifier that indicates operational condition or capacity. It can be: *Fully Capable*, *Damaged/Rendered Ineffective* or *Destroyed*.
-- **Headquarters Staff:** An amplifier that identifies the symbol as a headquarters.
-- **Higher Formation:** An amplifier that indicates number or title of higher echelon command of entity being displayed.
-- **Unique Designation:** An amplifier that uniquely identifies a particular symbol or track number.
-- **Additional Information:** An amplifier, content is implementation specific.
-- **Date-Time Group (DTG):** An amplifier for displaying a date-time group (DDHHMMZmmmYY or HHMMZ).
+- **Headquarters Staff:** An amplifier that identifies the symbol as a headquarter.
+- **Higher Formation:** An amplifier that indicates number or title of higher echelon command of the entity being displayed.
+- **Unique Designation:** An amplifier that uniquely identifies the entity being displayed or a track number.
+- **Additional Information:** An amplifier for additional information. The content is implementation specific.
+- **Date-Time Group (DTG):** An amplifier for displaying a date-time group in the format DDHHMMZmmmYY or HHMMZ.
 
 ### Preview Panel
 
