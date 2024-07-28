@@ -38,7 +38,7 @@ There are four identities available from left to right:
 A solid line is used when the identity of an entity is certain. 
 
 A dotted line is used when the identity of an entity is uncertain. 
-You can specify that an entity is uncertain by selecting the checkbox left to the identity buttons. 
+You can specify that an entity is uncertain by selecting the checkbox right to the identity buttons. 
 The meaning of the identities will change to:
 - Assumed Friend (Uncertain Friendly)
 - Suspect (Uncertain Hostile)
