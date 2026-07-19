@@ -38,15 +38,16 @@ For more information about the functions itself and its parameters, you can read
 The `mts_markers_fnc_createMarker` function needs a broadcast channel which is being used to send the marker to specific players and to change the transparency depending on the channel.  
 Non-editable, 3DEN or local (ID: -1) markers are always opaque and will therefore not change the transparency depending on the channel.
 
-| Channel/Broadcast options   | Broadcast targets                                                                |
-| --------------------------- | -------------------------------------------------------------------------------- |
-| Global (ID: 0)              | Broadcast to every human player on the server (excluding HC).                    |
-| Side (ID: 1)                | Broadcast to every player which is on the same side as the initiator.            |
-| Command (ID: 2)             | Broadcast to every group leader which is also on the same side as the initiator. |
-| Group (ID: 3)               | Broadcast to every player in the group where the initiator is a member of.       |
-| Vehicle (ID: 4)             | Broadcast to every player in the vehicle of the initiator.                       |
-| Direct (ID: 5)              | Broadcast to every player which is within 40 meters of the initiator.            |
-| Local (ID: -1; script only) | Broadcast only to the initiator.                                                 |
+| Channel/Broadcast options            | Broadcast targets                                                                            |
+| ------------------------------------ | -------------------------------------------------------------------------------------------- |
+| Global (ID: 0)                       | Broadcast to every human player on the server (excluding HC).                                |
+| Side (ID: 1)                         | Broadcast to every player which is on the same side as the initiator.                        |
+| Command (ID: 2)                      | Broadcast to every group leader which is also on the same side as the initiator.             |
+| Group (ID: 3)                        | Broadcast to every player in the group where the initiator is a member of.                   |
+| Vehicle (ID: 4)                      | Broadcast to every player in the vehicle of the initiator.                                   |
+| Direct (ID: 5)                       | Broadcast to every player which is within 40 meters of the initiator.                        |
+| Script Local (ID: -1; script only)   | Broadcast only to the initiator.                                                             |
+| Script Global (ID: -10; script only) | Broadcast to every player on the server. Does not add transparency when selecting a channel. |
 
 ## :warning: Server side function execution
 
