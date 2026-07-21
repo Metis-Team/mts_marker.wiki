@@ -65,6 +65,27 @@ private _bluforPlayer = _players select _firstBluforPlayerIndex;
 [_pos, 1, _editable, _markerParameter] remoteExecCall ["mts_markers_fnc_createMarker", _bluforPlayer];
 ```
 
+## Events
+
+We emit [CBA events](https://github.com/CBATeam/CBA_A3/wiki/Custom-Events-System) that can be used to hook in.
+
+| Event Key | Parameters | Locality | Description |
+|---------- |------------|----------|-------------|
+| `mts_markers_missionMarkerCreated` | [_namePrefix] | Server | After marker has been created. |
+| `mts_markers_missionMarkerDeleted` | [_namePrefix] | Server | After marker has been deleted. Marker configuration can still be accessed. |
+| `mts_markers_missionMarkerUpdated` | [_namePrefix, _editMarkerNamePrefix] | Server | After marker configuration has changed. This does not include position, scale, or alpha. |
+| `mts_markers_markerCreated` | [_namePrefix] | Local | After marker has been created. Only emitted to all players that will see the marker. |
+| `mts_markers_markerDeleted` | [_namePrefix] | Local | After marker has been deleted. Only emitted to all players that will see the marker. |
+| `mts_markers_markerSavedToClipboard` | [_namePrefix] | Local | After marker has been copied to clipboard. Only emitted to the player copying. |
+| `mts_markers_markerCopied` | [_newMarkerNamePrefix, _namePrefix] | Local | After marker has been created by pasting a copied marker from clipboard. Only emitted to the player pasting. |
+| `mts_markers_markerAlphaUpdated` | [_namePrefix, _alpha, _originAlpha] | Local | After marker's alpha has changed. Only emitted to all players that will see the change. |
+| `mts_markers_markerScaleUpdated` | [_namePrefix, _newScale, _originScale] | Local | After marker's scale has changed. Only emitted to all players that will see the change. |
+| `mts_markers_markerMoved` | [_namePrefix, _newPos, _originPos] | Local | After marker has been moved. Only emitted to all players that will see the change. |
+| `mts_markers_markerUpdated` | [_namePrefix, _editMarkerNamePrefix] | Local | After marker configuration has changed. Only emitted to the player editing the marker. |
+
+> [!NOTE]
+> Before every `(mission)MarkerUpdated` event, the `(mission)MarkerDeleted` and `(mission)MarkerCreated` events are emitted for the old and new markers respectively.
+
 ## Icon, Modifier and Echelon IDs
 
 For functions like `mts_markers_fnc_createMarker`, IDs are needed for the modifier or echelon parameter. Those IDs can be retrieved from the following tables: 
